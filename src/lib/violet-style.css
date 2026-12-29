@@ -1,0 +1,71 @@
+
+:root {
+  --bg-deep: #160E22;
+  --bg-base: #20152F;
+  --bg-card: #2C1D40;
+  --border-soft: #493366;
+  --accent: #7854A3;
+  --accent-light: #AD8BD6;
+  --text-main: #E3C8FA;
+  --gold: #F8C870;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: radial-gradient(circle at top right, #321F4B 0%, #160E22 65%);
+  color: var(--text-main);
+  margin: 0;
+  min-height: 100vh;
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+.glass-card {
+  background: rgba(44, 29, 64, 0.84);
+  border: 1px solid rgba(120, 84, 163, 0.42);
+  backdrop-filter: blur(10px);
+}
+.glass-bar {
+  background: rgba(22, 14, 34, 0.94);
+  border-top: 1px solid rgba(120, 84, 163, 0.45);
+  backdrop-filter: blur(14px);
+}
+.pill-active {
+  background: #7854A3 !important;
+  color: #FFFFFF !important;
+  border-color: #E3C8FA !important;
+}
+.gold-btn {
+  background: #F8C870;
+  color: #20152F;
+  font-weight: 700;
+}
+.gold-btn:hover { background: #FFD88D; }
+.safe-bottom { padding-bottom: calc(env(safe-area-inset-bottom, 0px) + 0.5rem); }
+
+/* High-visibility focus ring for TV remote D-pad & keyboard navigation */
+button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible, label:focus-visible {
+  outline: 3px solid #F8C870;
+  outline-offset: 2px;
+}
+
+/* 10-Foot TV Mode Scaling (auto on >=1536px or toggled manually) */
+body.tv-mode {
+  font-size: 18px;
+}
+body.tv-mode .tv-text-body {
+  font-size: 1.15rem !important;
+  line-height: 1.55 !important;
+}
+body.tv-mode .tv-btn {
+  padding-top: 0.65rem !important;
+  padding-bottom: 0.65rem !important;
+  font-size: 0.95rem !important;
+}
+body.tv-mode .glass-card {
+  padding: 1.25rem !important;
+  border-width: 2px;
+}
+body.tv-mode .glass-card:focus-within {
+  border-color: #F8C870;
+  box-shadow: 0 0 0 2px rgba(248, 200, 112, 0.35);
+}
